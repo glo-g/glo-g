@@ -8,7 +8,7 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,linux,git,github,aws" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,linux,git,github,aws,Docker" />
 </p>
 
 
